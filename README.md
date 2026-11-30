@@ -1,6 +1,6 @@
 # Air Quality Forecasting System
 
-A time series forecasting system to predict Air Quality Index (AQI) and pollutant levels using historical data from Indian cities.
+A time series forecasting system to predict Air Quality Index (AQI) and pollutant levels using historical data from INDIAN CITIES.
 
 ## Problem Statement
 
